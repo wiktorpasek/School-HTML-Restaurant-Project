@@ -1,0 +1,183 @@
+:root {
+    --bg-col: #16161c;
+    --bg-l-col: #fbf2db;
+    --fnt-col: white;
+    --fnt-d-col: #86847a;
+    --ac-col: #dd4522;
+}
+
+body {
+    font-family: "Raleway", Helvetica, Arial, sans-serif;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    position: fixed;
+    width: 100%;
+    border-bottom: 2px solid var(--bg-l-col);
+}
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    background-color: var(--bg-col);
+    padding: 10px;
+}
+nav > img {
+    height: 60px;
+    filter: invert(1);
+}
+.hrefs {
+    width: 50%;
+    display: flex;
+    gap: 40px;
+}
+.hrefs a {
+    color: var(--fnt-col);
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 15px;
+    font-weight: bold;
+    padding: 15px;
+}
+.selected, .hrefs a:hover {
+    color: var(--ac-col) !important;
+    border-bottom: 3px solid var(--ac-col);
+}
+.media-spol {
+    display: flex;
+    gap: 20px;
+}
+.media-spol img {
+    width: 30px;
+}
+.media-spol a:last-of-type {
+    filter: invert(1);
+}
+main {
+    display: flex;
+    flex-direction: column;
+}
+.top {
+    height: 100vh;
+    background-image: url(img/background.jpg);
+    background-position-x: left;
+    background-position-y: -1300px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.top-text {
+    width: 70%;
+    color: var(--fnt-col);
+}
+.top-text h1 {
+    font-size: 90px;
+}
+.top-text p {
+    margin: 8px 0;
+    font-size: 17px;
+}
+.button-href {
+    width: fit-content;
+    background-color: var(--ac-col);
+    padding: 20px;
+}
+.button-href a {
+    text-decoration: none;
+    color: var(--fnt-col);
+    font-weight: bold;
+}
+.dark {
+    background-color: var(--bg-col);
+    color: var(--fnt-col);
+}
+.light {
+    background-color: var(--bg-l-col);
+    color: var(--bg-col);
+}
+.img-left {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+.img-left > div {
+    height: 90%;
+}
+.img-left .text{
+    width: 40%;
+    width: 500px;
+}
+.img-left .text h2 {
+    font-size: 60px;
+}
+.img-left .text p {
+    font-size: 18px;
+}
+.img-left .text P:first-of-type {
+    font-weight: bold;
+}
+.kolor {
+    color: var(--ac-col);
+}
+.img-left .text a {
+    text-decoration: none;
+    color: var(--fnt-col);
+    font-weight: bold;
+}
+.img-left .img {
+    width: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+}
+.img-left .img img{
+    width: 500px;
+}
+.menu {
+    width: 100%;
+    display: flex;
+    flex-flow: row wrap;
+}
+.menu-item {
+    display: flex;
+    gap: 40px;
+    width: 50%;
+    margin: 20px 0;
+}
+.menu-item-text p {
+    font-size: 17px !important;
+    text-transform: uppercase;
+    margin: 0;
+}
+.menu-item-text p:last-of-type {
+    color: var(--fnt-d-col);
+}
+footer {
+    background-color: var(--bg-col);
+    color: var(--bg-l-col);
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer .text {
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+footer .text h2 {
+    font-size: 40px;
+}
+footer .text a {
+    color: var(--ac-col);
+    text-decoration: none;
+}

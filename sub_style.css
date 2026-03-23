@@ -1,0 +1,119 @@
+.sub-main {
+    height: 50vh;
+    background-image: url(img/background.jpg);
+    background-position-x: left;
+    background-position-y: -1600px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.sub-main .text {
+    color: var(--fnt-col);
+    width: 60%;
+    font-size: 40px;
+}
+.menu {
+    display: flex;
+    flex-direction: column;
+    background-color: var(--bg-col);
+    color: var(--fnt-col);
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.menu-category {
+    width: 60%;
+    font-size: 40px;
+    font-weight: bold;
+    color: var(--ac-col);
+}
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    margin: 0;
+}
+.text {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.text h3 {
+    font-size: 20px;
+    margin: 0;
+}
+.text p {
+    font-size: 14px;
+    margin: 0;
+}
+.price {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--ac-col);
+    font-weight: bold;
+    font-size: 20px;
+}
+.onas {
+    background-color: var(--bg-l-col);
+    padding: 80px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.onas > div {
+    width: 60%;
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+.onas-text {
+    font-size: 60px;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+.onas-img {
+    display: flex;
+    flex-direction: row;
+    gap: 40px;
+}
+.onas-img img {
+    width: 400px;
+}
+.onas-img .text p {
+    line-height: 30px;
+    font-size: 16px;
+}
+.kontakt {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    margin: 40px 0;
+    gap: 30px;
+}
+.kontakt > div {
+    width: 60%;
+}
+.kontakt-title {
+    font-size: 40px;
+    color: var(--ac-col);
+}
+.kontakt-sub {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.kontakt-sub h3 {
+    font-size: 30px;
+    color: var(--ac-col);
+}
+.kontakt-sub a {
+    color: var(--ac-col);
+    text-decoration: none;
+}
+.kontakt-iframe {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}

@@ -1,0 +1,1 @@
+Jest to mój projekt z technikum. W pełni własnoręczny 0 AI. Robiony kilka lat temu wiec wygląda trochę staro.
